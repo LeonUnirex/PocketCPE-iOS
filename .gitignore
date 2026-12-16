@@ -1,0 +1,15 @@
+private/
+artifacts/
+vendor/
+toolchains/
+__pycache__/
+.DS_Store
+*.key
+*.pem
+*.p12
+*.mobileprovision
+*.ipa
+*.apk
+*.log
+xcuserdata/
+.env
